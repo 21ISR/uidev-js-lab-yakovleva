@@ -3,7 +3,7 @@ const sum = score.reduce((acc, n) => acc + n, 0)
 const len = score.length
 console.log((sum/len).toFixed(2))
 
-const hor = score.filter(n => n>3)
+const hor = score.filter(n => n > 3)
 const hormap = hor.map(n => 'Оценка:' +n)
 console.log(hor, hormap)
 
@@ -20,10 +20,10 @@ const products = [
 ]
 const filter = products.filter(n => n.price < 10000)
 const map = products.map(n => n.name)
-const reduce = products.reduce((acc, n)=> acc+n.price, 0)
+const reduce = products.reduce((acc, n) => acc + n.price, 0)
 console.log(filter, map, reduce)
 
-const mas = [12, 45, 7, 33, 18]
+const mas = [12, 45, 7, 33, 18] 
 const massome = mas.some(n => n > 40)
-const masevery = mas.every(n => n >5)
+const masevery = mas.every(n => n > 5)
 console.log(massome, masevery)
