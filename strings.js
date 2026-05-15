@@ -16,3 +16,6 @@ console.log(newdata.join('.'))
 
 const str = "Node.js разработчик"
 console.log(str.startsWith("Node"), str.endsWith("разработчик"))
+
+const n = "42"
+console.log(n.padStart(8, "0"))
