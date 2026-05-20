@@ -40,3 +40,12 @@ const mergeUsers = {
 }
 console.log(mergeUsers);
 
+function countByField(arr, field) {
+    return arr.reduce((acc, item) => {
+        const keyr = item[field]
+        acc[keyr] = (acc[keyr] || 0) + 1
+        return acc
+    }, {})
+}
+
+console.log(countByField(students, "passed"))
