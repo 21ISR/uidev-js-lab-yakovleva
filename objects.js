@@ -22,4 +22,21 @@ const students = [
   { name: "Вера", grade: 3.5, passed: true },
   { name: "Григорий", grade: 4.1, passed: true },
   { name: "Дарья", grade: 2.5, passed: false },
+ 
 ]
+const passtudent = students.filter(n => n.passed == true)
+const mapstud = passtudent.map(n => n.name)
+console.log(mapstud)
+const findstud = students.find(n => n.grade > 4.5)
+console.log(findstud)
+const sum = students.reduce((acc, n) => acc + n.grade, 0)
+const len = students.length
+console.log((sum/len).toFixed(2))
+
+const u1 = { name: "Иван", age: 20, city: "Казань" }
+const u2 = { name: "Иван Петров", email: "ivan@mail.ru", city: "Москва" }
+const mergeUsers = {
+    ...u1, ...u2
+}
+console.log(mergeUsers);
+
